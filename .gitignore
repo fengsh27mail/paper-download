@@ -1,0 +1,19 @@
+# outputs
+enhanced_downloads/
+downloads/
+papers/
+*.pdf
+*.log
+dl.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
